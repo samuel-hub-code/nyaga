@@ -1,0 +1,57 @@
+img{
+    align-items: center;
+    height: 290px;
+    position: relative;
+}
+
+#gb{
+    height: 200px;
+    margin-left: 29%;
+}
+h1{
+    text-align: center;
+    background-color: brown;
+      padding: 2rem;  padding: 2rem;
+
+}
+h3{
+    text-align: center;
+}
+#main{
+   margin-left: 29%;
+    padding: 2rem;
+}
+.pp1{
+    width: 100px;
+    padding-right: 30%;
+    border: double;
+    background-color: green;
+   
+
+}
+.pp2{
+   width: 100px;
+    padding-right: 30%;
+ border: double;
+ background-color: green;
+ border-left: 20%;
+}
+.pp3{
+   width: 100px;
+    border: double;
+    background-color: green;
+}
+.ten{
+    display: flex;
+}
+body{
+    background-color: rgba(128, 128, 128, 0.406);
+}
+nav{
+    background-color: brown;
+    padding: 3%;
+    text-align: center;
+}
+.r{
+    text-align: center;
+}
